@@ -21,38 +21,31 @@
 ---
 
 ## Project Structure
-
+```bash
 LectureLAN/
-│
-├── android/                      # Native Android code (auto-generated)
-├── ios/                          # Native iOS code (optional)
-├── lib/                          # Main application source code
-│   │
-│   ├── main.dart                 # Entry point of the app
-│   │
-│   ├── models/                   # Data models
-│   │   └── timetable_update.dart     # Model class for a timetable update
-│   │
-│   ├── pages/                    # Screens / UI components
-│   │   ├── home_page.dart            # Mode selection (admin or student)
-│   │   ├── admin_panel.dart          # Interface for admin to send updates
-│   │   └── student_panel.dart        # Interface for students to receive updates
-│   │
-│   ├── services/                 # Core logic and background services
-│       ├── udp_service.dart          # Handles UDP communication over LAN
-│       ├── notification_service.dart # Displays local notifications on student devices
-│       └── file_storage.dart         # Manages backup and restore of updates locally
-│
-├── assets/                      # Static assets (fonts, icons, etc.)
-│   ├── icon.png                     # App launcher icon (used in Android and iOS)
+├── android/
+├── ios/
+├── assets/
+│   ├── icon.png
 │   └── fonts/
-│       └── Poppins-Regular.ttf      # Custom font for UI
-│
-├── pubspec.yaml                 # Project configuration: dependencies, assets, fonts
-├── README.md                    # Project overview and setup guide
-├── LICENSE                      # Project license (MIT or other)
-└── .gitignore                   # Git ignore rules
-
+│       └── Poppins-Regular.ttf
+├── lib/
+│   ├── main.dart
+│   ├── models/
+│   │   └── timetable_update.dart
+│   ├── pages/
+│   │   ├── home_page.dart
+│   │   ├── admin_panel.dart
+│   │   └── student_panel.dart
+│   └── services/
+│       ├── udp_service.dart
+│       ├── notification_service.dart
+│       └── file_storage.dart
+├── pubspec.yaml
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 ---
 
 ## Setup Instructions
