@@ -1,0 +1,21 @@
+name: lecturelan
+
+environment:
+  sdk: '^3.8.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^17.0.0
+  path_provider: ^2.1.1
+  intl: ^0.18.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
